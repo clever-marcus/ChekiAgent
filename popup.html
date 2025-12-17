@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChekiPitch</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>🎤 ChekiPitch</h1>
+      <p class="subtitle">Smart AI pitches with voice</p>
+    </header>
+
+    <!-- OpenRouter Key -->
+    <section class="card">
+      <label class="label">OpenRouter API Key</label>
+      <input type="password" id="apiKey" class="input" placeholder="sk-or-..." />
+      <button id="saveKey" class="btn btn-small">Save Key</button>
+      <p id="keyStatus" class="status"></p>
+    </section>
+
+    <!-- Generate Pitch Button -->
+    <button id="pitchBtn" class="btn btn-large">
+      <span id="pitchText">Generate Pitch</span>
+      <div id="loadingSpinner" class="spinner" style="display: none;"></div>
+    </button>
+
+    <!-- Product Info -->
+    <section class="card product-card" id="productInfo" style="display: none;">
+      <h3>Product</h3>
+      <p><strong>Title:</strong> <span id="title" class="product-title"></span></p>
+      <p><strong>Price:</strong> <span id="price" class="price-highlight"></span></p>
+    </section>
+
+    <!-- Pitch Text + Voice Controls -->
+    <section class="card pitch-card" id="script" style="display: none;">
+      <h3>Sales Pitch</h3>
+      <textarea id="scriptText" rows="8" readonly style="width:100%; resize: vertical;"></textarea>
+      <div class="voice-buttons">
+        <button id="playBtn" class="btn btn-primary">▶️ Play Voice</button>
+        <button id="stopBtn" class="btn btn-secondary">⏹ Stop</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

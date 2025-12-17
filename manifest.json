@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ChekiPitch",
+  "version": "1.0",
+  "description": "AI voice salesperson for ecommerce products",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [],
+  "host_permissions": ["<all_urls>"]
+}
